@@ -1,0 +1,28 @@
+Options -Indexes
+Options -ExecCGI
+
+# Security headers
+Header always set X-Frame-Options "DENY"
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-XSS-Protection "1; mode=block"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+Header always unset X-Powered-By
+Header always unset Server
+
+# Remove PHP version exposure
+ServerSignature Off
+
+RewriteEngine On
+RewriteBase /
+
+# Block direct access to sensitive files
+RewriteRule ^\.env$ - [F,L]
+RewriteRule ^config/ - [F,L]
+RewriteRule ^storage/ - [F,L]
+RewriteRule ^exceptions/ - [F,L]
+
+# Route all requests through public/index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ public/index.php [QSA,L]

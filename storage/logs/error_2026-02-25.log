@@ -1,0 +1,402 @@
+[2026-02-25 00:31:59] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:31:59] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:32:03] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:32:03] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:32:47] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:32:47] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:32:49] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:32:49] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:01] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:01] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:03] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:03] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:04] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:04] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:15] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:15] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:16] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:16] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:19] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:19] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:19] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:24] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:24] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:24] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:24] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:25] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:25] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:25] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:25] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:27] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:27] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:27] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:27] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:31] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:31] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:31] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:31] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:32] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:32] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:32] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:32] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:45] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:45] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:49] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:49] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:51] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:51] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:58] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:35:58] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:36:01] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:36:01] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:36:02] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:36:02] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:36:03] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:36:03] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:36:07] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:36:07] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:37:15] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:37:15] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:37:16] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:37:16] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:37:17] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:37:17] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:37:59] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(190): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:40:09] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(204): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:40:09] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(204): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
+[2026-02-25 00:40:13] Error: Call to undefined method JWT::decode() in C:\xampp\htdocs\backend\middleware\AuthMiddleware.php:15
+Stack trace:
+#0 C:\xampp\htdocs\backend\core\Router.php(55): AuthMiddleware::handle(Array)
+#1 C:\xampp\htdocs\backend\public\index.php(204): Router->dispatch('GET', '/api/superadmin...')
+#2 {main}
+
